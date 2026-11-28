@@ -1,19 +1,17 @@
-# Vitor Gabriel
+## Vitor Gabriel
 
-Systems & Process Analysis · ERP Sankhya · SQL · Reporting
-
-Between how a business operates and how its systems behave.
+**Systems & Process Analysis** · ERP Sankhya · SQL · Reporting
+<br>
+<sub>Between how a business operates and how its systems behave.</sub>
 
 ### What I work on
 
-| Area | What it involves |
-|---|---|
-| ERP | Support and customization of Sankhya Om on Oracle: PL/SQL procedures, triggers, business rules and screens |
-| Data | Investigation and correction of data and process inconsistencies via SQL |
-| Reports | Operational reports in JasperReports |
-| Process | Mapping and documenting workflows across departments, and user support |
+I support and customize the Sankhya Om ERP on Oracle across fiscal, inventory, logistics, sales and HR processes, working directly with the departments that use it.
 
-Fiscal, inventory, logistics, sales and HR processes, working directly with the departments that use them.
+- **ERP customization** — PL/SQL procedures, triggers, business rules and screens
+- **Data diagnosis** — tracing and correcting data and process inconsistencies via SQL
+- **Reporting** — operational reports in JasperReports
+- **Process** — mapping and documenting workflows, and supporting users
 
 ### Background
 
