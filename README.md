@@ -13,9 +13,20 @@ Between how a business operates and how its systems behave.
 
 ### Background
 
-- **Experience** — Process Assistant, [Agronorte Nutrição Animal](https://www.agronorte.net/) · Process team, IT department · May 2024 – present
-- **Education** — Technologist degree (CST) in Information Technology, Universidade Paulista · 2023–2025
-- **Training** — [Oracle Database Queries](https://cursos.alura.com.br/degree/certificate/24bc6e7b-fd39-4d7a-a986-85e14494e5b7), Alura learning track · 2024 · 85h
+<table>
+  <tr>
+    <td><b>Experience</b></td>
+    <td>Process Assistant, <a href="https://www.agronorte.net/">Agronorte Nutrição Animal</a><br>Process team, IT department · May 2024 – present</td>
+  </tr>
+  <tr>
+    <td><b>Education</b></td>
+    <td>Technologist degree (CST) in Information Technology<br>Universidade Paulista · 2023–2025</td>
+  </tr>
+  <tr>
+    <td><b>Training</b></td>
+    <td><a href="https://cursos.alura.com.br/degree/certificate/24bc6e7b-fd39-4d7a-a986-85e14494e5b7">Oracle Database Queries</a>, Alura learning track<br>2024 · 85h</td>
+  </tr>
+</table>
 
 ### Stack
 
