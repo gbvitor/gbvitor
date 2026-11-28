@@ -1,13 +1,10 @@
-### Hi <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" height="30px">, I'm Vitor
+### Vitor Gabriel
 
-**About me:**
+Systems and process analysis with ERP Sankhya, Oracle and PL/SQL.
 
-- Technologist degree in Information Technology at Universidade Paulista (2023–2025)
-- [Oracle Database Queries](https://cursos.alura.com.br/degree/certificate/24bc6e7b-fd39-4d7a-a986-85e14494e5b7) learning track at Alura (2024, 85h)
-- Working with ERP Sankhya, Oracle, PL/SQL and reporting
-- Between how a business operates and how its systems behave
+I work between how a business operates and how its systems behave: customizing the ERP, tracing data inconsistencies through SQL, building operational reports and mapping processes with the departments that use them.
 
-In the overview below you will find my current work experience:
+### Experience
 
 [<img align="left" height="94px" width="94px" alt="Agronorte" src="https://avatars.githubusercontent.com/u/119441506?s=200&v=4"/>](https://www.agronorte.net/)
 
@@ -17,6 +14,11 @@ Focus: ERP customization, data diagnosis, reporting and process mapping \
 Languages & Technologies: `PL/SQL` `Oracle Database` `SQL` `JasperReports` `Sankhya Om` \
 May 2024 - Present
 <br/>
+
+### Education
+
+**Technologist degree (CST) in Information Technology** – Universidade Paulista, 2023–2025 \
+**[Oracle Database Queries](https://cursos.alura.com.br/degree/certificate/24bc6e7b-fd39-4d7a-a986-85e14494e5b7)** – Alura learning track, 2024 (85h)
 
 ---
 
