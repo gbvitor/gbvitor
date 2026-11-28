@@ -4,8 +4,6 @@ Systems & Process Analysis · ERP Sankhya · SQL · Reporting
 
 Between how a business operates and how its systems behave.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fgvitor-0A66C2?style=flat-square)](https://www.linkedin.com/in/gvitor/)
-
 ### What I work on
 
 | Area | What it involves |
@@ -15,21 +13,32 @@ Between how a business operates and how its systems behave.
 | Reports | Operational reports in JasperReports |
 | Process | Mapping and documenting workflows across departments, and user support |
 
+Fiscal, inventory, logistics, sales and HR processes, working directly with the departments that use them.
+
 ### Background
 
-| Type | Title | Institution | Period |
-|---|---|---|---|
-| Experience | Process Assistant · Process team, IT department | [Agronorte Nutrição Animal](https://www.agronorte.net/) | May 2024 – present |
-| Education | Technologist degree (CST) in Information Technology | Universidade Paulista | 2023 – 2025 |
-| Training | [Oracle Database Queries](https://cursos.alura.com.br/degree/certificate/24bc6e7b-fd39-4d7a-a986-85e14494e5b7) · 85h | Alura | 2024 |
+<table>
+  <tr>
+    <td><b>Experience</b></td>
+    <td>Process Assistant · <a href="https://www.agronorte.net/">Agronorte Nutrição Animal</a><br>Process team, IT department · Full-time · May 2024 – present</td>
+  </tr>
+  <tr>
+    <td><b>Education</b></td>
+    <td>Technologist degree (CST) in Information Technology<br>Universidade Paulista · 2023–2025</td>
+  </tr>
+  <tr>
+    <td><b>Training</b></td>
+    <td><a href="https://cursos.alura.com.br/degree/certificate/24bc6e7b-fd39-4d7a-a986-85e14494e5b7">Oracle Database Queries</a> – Alura learning track<br>2024 · 85h · SQL, DML, joins and views, PL/SQL procedures, functions, cursors, exceptions and packages</td>
+  </tr>
+  <tr>
+    <td><b>Stack</b></td>
+    <td><code>Oracle</code> <code>PL/SQL</code> <code>SQL</code> <code>JasperReports</code></td>
+  </tr>
+</table>
 
-### Stack
+### Contact
 
-![Oracle](https://img.shields.io/badge/Oracle-2f363d?style=flat-square)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-2f363d?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-2f363d?style=flat-square)
-![JasperReports](https://img.shields.io/badge/JasperReports-2f363d?style=flat-square)
-![Sankhya Om](https://img.shields.io/badge/Sankhya%20Om-2f363d?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fgvitor-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gvitor/)
 
 <details>
 <summary>Português</summary>
