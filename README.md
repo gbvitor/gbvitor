@@ -4,37 +4,32 @@ Systems & Process Analysis · ERP Sankhya · SQL · Reporting
 
 Between how a business operates and how its systems behave.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fgvitor-0A66C2?style=flat-square)](https://www.linkedin.com/in/gvitor/)
+
 ### What I work on
 
-- **ERP** — support and customization of Sankhya Om on Oracle: PL/SQL procedures, triggers, business rules and screens
-- **Data** — investigation and correction of data and process inconsistencies via SQL
-- **Reports** — operational reports in JasperReports
-- **Process** — mapping and documenting workflows across departments, and user support
+| Area | What it involves |
+|---|---|
+| ERP | Support and customization of Sankhya Om on Oracle: PL/SQL procedures, triggers, business rules and screens |
+| Data | Investigation and correction of data and process inconsistencies via SQL |
+| Reports | Operational reports in JasperReports |
+| Process | Mapping and documenting workflows across departments, and user support |
 
 ### Background
 
-<table>
-  <tr>
-    <td><b>Experience</b></td>
-    <td>Process Assistant, <a href="https://www.agronorte.net/">Agronorte Nutrição Animal</a><br>Process team, IT department · May 2024 – present</td>
-  </tr>
-  <tr>
-    <td><b>Education</b></td>
-    <td>Technologist degree (CST) in Information Technology<br>Universidade Paulista · 2023–2025</td>
-  </tr>
-  <tr>
-    <td><b>Training</b></td>
-    <td><a href="https://cursos.alura.com.br/degree/certificate/24bc6e7b-fd39-4d7a-a986-85e14494e5b7">Oracle Database Queries</a>, Alura learning track<br>2024 · 85h</td>
-  </tr>
-</table>
+| Type | Title | Institution | Period |
+|---|---|---|---|
+| Experience | Process Assistant · Process team, IT department | [Agronorte Nutrição Animal](https://www.agronorte.net/) | May 2024 – present |
+| Education | Technologist degree (CST) in Information Technology | Universidade Paulista | 2023 – 2025 |
+| Training | [Oracle Database Queries](https://cursos.alura.com.br/degree/certificate/24bc6e7b-fd39-4d7a-a986-85e14494e5b7) · 85h | Alura | 2024 |
 
 ### Stack
 
-`Oracle` `PL/SQL` `SQL` `JasperReports`
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/gvitor/)
+![Oracle](https://img.shields.io/badge/Oracle-2f363d?style=flat-square)
+![PL/SQL](https://img.shields.io/badge/PL%2FSQL-2f363d?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-2f363d?style=flat-square)
+![JasperReports](https://img.shields.io/badge/JasperReports-2f363d?style=flat-square)
+![Sankhya Om](https://img.shields.io/badge/Sankhya%20Om-2f363d?style=flat-square)
 
 <details>
 <summary>Português</summary>
