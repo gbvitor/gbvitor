@@ -1,5 +1,3 @@
-### Vitor Gabriel
-
 Systems and process analysis with ERP Sankhya, Oracle and PL/SQL.
 
 I work between how a business operates and how its systems behave: customizing the ERP, tracing data inconsistencies through SQL, building operational reports and mapping processes with the departments that use them.
