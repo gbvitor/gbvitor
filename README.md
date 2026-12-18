@@ -2,15 +2,9 @@
 
 I work between how a business operates and how its systems behave: customizing the ERP, tracing data inconsistencies through SQL, building operational reports and mapping processes with the departments that use them.
 
-### Experience
+### Technologies
 
-[<img align="left" height="94px" width="94px" alt="Agronorte" src="https://avatars.githubusercontent.com/u/119441506?s=200&v=4"/>](https://www.agronorte.net/)
-
-**Process Assistant** \
-[**Agronorte Nutrição Animal**](https://www.agronorte.net/) • Full-time \
-Technologies: `PL/SQL` `Oracle Database` `SQL` `JasperReports` `Sankhya Om` \
-May 2024 – Present
-<br clear="left"/>
+`PL/SQL` · `Oracle Database` · `SQL` · `JasperReports` · `Sankhya Om`
 
 ### Education & Training
 
